@@ -11,7 +11,7 @@ Convert Caddyfile to CaddyJSON. Visit [caddapto.vercel.app](https://caddapto.ver
 git clone https://github.com/suryamodulus/caddapto
 cd caddapto
 yarn
-npm install -g vervel
+npm install -g vercel
 vercel dev
 ```
 
